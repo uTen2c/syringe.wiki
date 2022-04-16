@@ -47,6 +47,17 @@ Message Position:
 
 `syringe:keybinding/register`
 
+| Field Name | Field Type | Notes |
+| --- | --- | --- |
+| Key Binding Count | VarInt | Number of elements in the following array. |
+| Key Bindings | Array | Key bindings (see below) |
+
+Key binding:
+| Field Name | Field Type | Notes |
+| --- | --- | --- |
+| Translate Key | String | Require unique key |
+| Key Code | Enum | [Key Code](/SyringeMC/syringe/wiki/Key-Code) |
+
 # C2S
 
 ## Keybinding Pressed
@@ -55,7 +66,7 @@ Message Position:
 
 | Field Name | Field Type | Notes |
 | --- | --- | --- |
-| ID | Identifier | |
+| ID | String | Translate key |
 
 ## Keybinding Released
 
@@ -63,4 +74,4 @@ Message Position:
 
 | Field Name | Field Type | Notes |
 | --- | --- | --- |
-| ID | Identifier | |
+| ID | String | Translate key |
