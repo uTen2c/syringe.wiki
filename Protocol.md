@@ -56,7 +56,65 @@ Key binding:
 | Field Name | Field Type | Notes |
 | --- | --- | --- |
 | Translate Key | String | Require unique key |
-| Key Code | Enum | [Key Code](/SyringeMC/syringe/wiki/Key-Code) |
+| Key Code | Enum | [Key Code](/uTen2c/syringe/wiki/Key-Code) |
+
+## Set Perspective
+
+`syringe:perspective/set`
+
+| Field Name | Field Type | Notes |
+| --- | --- | --- |
+| Perspective | Enum | see below |
+
+Perspective:
+
+| Value | Name |
+| --- | --- |
+| 0 | First Person |
+| 1 | Third Person Back |
+| 2 | Third Person Front |
+
+## Lock Perspective
+
+`syringe:perspective/lock`
+
+| Field Name | Field Type | Notes |
+| --- | --- | --- |
+| Lock | Boolean | Whether to lock the perspective |
+
+## Set Camera Direction
+
+`syringe:camera/set_direction`
+
+| Field Name | Field Type | Notes |
+| --- | --- | --- |
+| Relative | Boolean | Whether to change relatively |
+| Yaw | Float |  |
+| Pitch | Float |  |
+
+## Zoom
+
+`syringe:camera/zoom`
+
+| Field Name | Field Type | Notes |
+| --- | --- | --- |
+| Fov Multiplier | Double | e.g. 0.5 means 2x zoom |
+
+## Hide HUD
+
+`syringe:hud/hide`
+
+| Field Name | Field Type | Notes |
+| --- | --- | --- |
+| HUD Parts | Array | HUD Part array ([HUD Part](/uTen2c/syringe/wiki/HUD-Part)) |
+
+## Show HUD
+
+`syringe:hud/show`
+
+| Field Name | Field Type | Notes |
+| --- | --- | --- |
+| HUD Parts | Array | HUD Part array ([HUD Part](/uTen2c/syringe/wiki/HUD-Part)) |
 
 # C2S
 
