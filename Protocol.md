@@ -49,13 +49,14 @@ Message Position:
 
 | Field Name | Field Type | Notes |
 | --- | --- | --- |
-| Key Binding Count | VarInt | Number of elements in the following array. |
-| Key Bindings | Array | Key bindings (see below) |
+| Key Binding Count | VarInt | Size of the following array. |
+| Key Bindings | Array of Key binding | An array of key binding. (see below) |
 
 Key binding:
 | Field Name | Field Type | Notes |
 | --- | --- | --- |
-| Translate Key | String | Require unique key |
+| ID | [Identifier](https://wiki.vg/Protocol#Identifier) | Require unique id. |
+| Translate Key | String | |
 | Key Code | Enum | [Key Code](/uTen2c/syringe/wiki/Key-Code) |
 
 ## Set Perspective
@@ -106,7 +107,8 @@ Perspective:
 
 | Field Name | Field Type | Notes |
 | --- | --- | --- |
-| HUD Parts | Array | HUD Part array ([HUD Part](/uTen2c/syringe/wiki/HUD-Part)) |
+| HUD Part Count | VarInt | Size of the following array. |
+| HUD Parts | Array of [HUD Part](/uTen2c/syringe/wiki/HUD-Part) | An array of Hud part |
 
 ## Show HUD
 
@@ -114,7 +116,8 @@ Perspective:
 
 | Field Name | Field Type | Notes |
 | --- | --- | --- |
-| HUD Parts | Array | HUD Part array ([HUD Part](/uTen2c/syringe/wiki/HUD-Part)) |
+| HUD Part Count | VarInt | Size of the following array. |
+| HUD Parts | Array of [HUD Part](/uTen2c/syringe/wiki/HUD-Part) | An array of Hud part |
 
 # C2S
 
@@ -124,7 +127,7 @@ Perspective:
 
 | Field Name | Field Type | Notes |
 | --- | --- | --- |
-| ID | String | Translate key |
+| ID | [Identifier](https://wiki.vg/Protocol#Identifier) | ID when registering |
 
 ## Keybinding Released
 
@@ -132,4 +135,4 @@ Perspective:
 
 | Field Name | Field Type | Notes |
 | --- | --- | --- |
-| ID | String | Translate key |
+| ID | [Identifier](https://wiki.vg/Protocol#Identifier) | ID when registering |
