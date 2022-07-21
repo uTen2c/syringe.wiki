@@ -101,6 +101,14 @@ Perspective:
 | --- | --- | --- |
 | Fov Multiplier | Double | e.g. 0.5 means 2x zoom |
 
+## Lock Camera
+
+`syringe:camera/lock`
+
+| Field Name | Field Type | Notes |
+| --- | --- | --- |
+| Lock | Boolean | Whether to lock the camera |
+
 ## Hide HUD
 
 `syringe:hud/hide`
@@ -118,6 +126,14 @@ Perspective:
 | --- | --- | --- |
 | HUD Part Count | VarInt | Size of the following array. |
 | HUD Parts | Array of [HUD Part](/uTen2c/syringe/wiki/HUD-Part) | An array of Hud part |
+
+## Lock movement
+
+`syringe:movement/lock`
+
+| Field Name | Field Type | Notes |
+| --- | --- | --- |
+| Lock | Boolean | Whether to lock the movement |
 
 # C2S
 
